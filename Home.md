@@ -88,4 +88,4 @@ npm run dev
 - [Express Documentation](https://expressjs.com/)
 
 
-[Index](https://github.com/edtroleis/wiki1/wiki)
+[Index](https://github.com/edtroleis/wiki-index/wiki)
